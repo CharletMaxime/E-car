@@ -1,0 +1,207 @@
+/* Variables CSS pour la cohérence des couleurs */
+:root {
+    --primary-red: #e32636;
+    --background-dark: #1a1d21;
+    --text-white: #ffffff;
+    --text-gray: rgba(255, 255, 255, 0.87);
+    --text-light-gray: rgba(255, 255, 255, 0.6);
+}
+
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-dark);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-white);
+}
+
+/* Header */
+.header {
+    background-color: var(--primary-red);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Conteneur principal */
+.cgu-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Styles des titres */
+h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-align: center;
+}
+
+.cgu-content h2 {
+    font-size: 2rem;
+    color: var(--text-white);
+    margin: 3rem 0 1.5rem;
+    font-weight: normal;
+}
+
+.cgu-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-light-gray);
+    margin: 1.5rem 0 1.5rem 1.5rem;
+    font-weight: normal;
+}
+
+/* Styles du contenu */
+.content-wrapper {
+    margin-left: 2rem;
+}
+
+.cgu-content p {
+    color: var(--text-gray);
+    margin: 1rem 0;
+}
+
+.cgu-content ul {
+    list-style-type: disc;
+    margin: 1rem 0 0 4.5rem;
+    padding-left: 1rem;
+}
+
+.cgu-content li {
+    color: var(--text-gray);
+    margin: 0.5rem 0;
+}
+
+.cgu-content .p-h3 {
+    margin-left: 3rem;
+}
+
+/* Media Queries */
+@media screen and (max-width: 1024px) {
+    .cgu-content {
+        padding: 1.5rem;
+    }
+
+    h1.page-title {
+        font-size: 2rem;
+        margin: 1.5rem 1.5rem 2rem;
+    }
+
+    .content-wrapper {
+        margin-left: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        padding: 0.8rem;
+    }
+
+    .logo {
+        width: 32px;
+        height: 32px;
+    }
+
+    .header-icons {
+        gap: 1rem;
+    }
+
+    .header-icons img {
+        width: 20px;
+        height: 20px;
+    }
+
+    h1.page-title {
+        font-size: 1.8rem;
+        margin: 1rem 1rem 1.5rem;
+    }
+
+    .cgu-content h2 {
+        font-size: 1.6rem;
+    }
+
+    .cgu-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .content-wrapper {
+        margin-left: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header {
+        padding: 0.6rem;
+    }
+
+    .logo {
+        width: 28px;
+        height: 28px;
+    }
+
+    .header-icons {
+        gap: 0.8rem;
+    }
+
+    h1.page-title {
+        font-size: 1.5rem;
+        margin: 1rem 0.5rem;
+    }
+
+    .cgu-content {
+        padding: 1rem;
+    }
+
+    .content-wrapper {
+        margin-left: 0.5rem;
+    }
+
+    .cgu-content h2 {
+        font-size: 1.4rem;
+        margin: 2rem 0 1rem;
+    }
+
+    .cgu-content h3 {
+        font-size: 1.2rem;
+        margin: 1rem 0;
+    }
+
+    .cgu-content p,
+    .cgu-content li {
+        font-size: 0.95rem;
+    }
+}
+
+/* Styles d'impression */
+@media print {
+    .header {
+        display: none;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .cgu-content {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .cgu-content h2,
+    .cgu-content h3,
+    .cgu-content p,
+    .cgu-content li {
+        color: black;
+    }
+}

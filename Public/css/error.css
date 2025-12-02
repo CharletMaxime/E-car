@@ -1,0 +1,175 @@
+/**
+ * Stylesheet for the error template
+ */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Navbar Styles */
+.navBar {
+    background-color: rgba(0, 0, 0, 0.55);
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.navBar .navLinks {
+    display: flex;
+    gap: 15px;
+}
+
+.navBar .navLinks a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.navBar .navLinks a:hover {
+    color: #ccc;
+}
+
+/* Logo Styles */
+.logoHome {
+    display: flex;
+    width: 6vh;
+    max-width: 80px;
+}
+
+/* Video Background */
+#myVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Main Heading Styles */
+h1 {
+    color: white;
+    text-shadow: 4px 2px 0 black;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-top: 15vh;
+}
+
+/* Footer Styles */
+.footerError {
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    position : fixed;
+    bottom: 0;
+}
+
+.footerError .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.footerError .footerLinks {
+    color: palevioletred;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.footerError .footerLinks:hover {
+    color: #ccc;
+}
+
+.accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16vh;
+}
+
+#accueil {
+    background-color: rgba(0, 0, 0, 0);
+    color: black;
+    width: 8.5em;
+    height: 2.9em;
+    border: rgba(219, 97, 100) 0.2em solid;
+    border-radius: 11px;
+    text-align: center;
+    transition: all 0.6s ease;
+    font-size: 15px;
+}
+
+#accueil:hover {
+    background-color: palevioletred;
+    cursor: pointer;
+}
+
+
+/* Responsive Design */
+
+/* Tablet (768px and below) */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+        margin-top: 20vh;
+    }
+
+    .navBar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navBar .navLinks {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footerError .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footerError .footerLinks {
+        font-size: 1rem;
+    }
+}
+
+/* Mobile (480px and below) */
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+        margin-top: 25vh;
+    }
+
+    .navBar {
+        padding: 5px 10px;
+    }
+
+    .navBar .navLinks a {
+        font-size: 1rem;
+    }
+
+    .logoHome {
+        width: 8vh;
+        max-width: 60px;
+    }
+
+    .footerError {
+        padding: 15px 0;
+    }
+
+    .footerError .footerLinks {
+        font-size: 0.9rem;
+    }
+}

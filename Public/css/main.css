@@ -1,0 +1,67 @@
+.home-button {
+    display: block;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1000;
+    background-color: #6c757d;
+    border-radius: 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+#loggedAs {
+    z-index: 1000;
+    position: fixed;
+    bottom: 5px;
+    right: 20px;
+    transition: all 0.2s ease-in-out;
+
+}
+
+.stats-button {
+    display: block;
+    position: fixed;
+    bottom: 110px;
+    left: 20px;
+    z-index: 1000;
+    background-color: #6c757d;
+    border-radius: 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+.home-button-img {
+    display: block;
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    border-radius: 30px;
+    background-color: #5a6268;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Effets hover */
+.home-button:hover .home-button-img {
+    background-color: #5a6268;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transform: scale(1.05);
+}
+
+/* Effets active */
+.home-button:active .home-button-img {
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 800px) {
+    .home-button {
+        display: none;
+    }
+}
+
+@media (max-width: 1368px) {
+    .home-button {
+        display: none;
+    }
+
+}

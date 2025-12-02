@@ -1,0 +1,15 @@
+.idea/dataSources.xml
+.idea/discord.xml
+.idea/modules.xml
+.idea/php.xml
+.idea/vcs.xml
+.idea/S3_B1_Papers-Please.iml
+.idea/.idea
+Config/dev.ini
+.phpunit.result.cache
+/vendor
+node_modules
+package-lock.json
+.idea/.name
+.idea/.idea/workspace.xml
+/.idea

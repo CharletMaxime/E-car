@@ -1,0 +1,55 @@
+#row1, #row2 {
+    min-height: 500px;
+}
+
+#lessonCard {
+    height: 70%;
+}
+
+#lessonSelect {
+    height: 70%;
+    overflow-y: auto;
+}
+
+.day {
+    width: 50px;
+    height: 50px;
+    border: solid 1px #ccc;
+}
+
+.button-height, .button-create, .button-details-lesson {
+    min-height: 40px;
+}
+
+.hoverScale:hover {
+    transform: scale(1.12);
+}
+
+.title-width {
+    width: 120px;
+}
+
+#case-vide {
+    width: 80px;
+}
+
+#case-vide:hover {
+    transform: scale(1.4);
+}
+
+.disabled {
+    pointer-events: none;
+    opacity: 0.6;
+    color: black;
+    min-height: 40px;
+}
+
+a#linkStats {
+    text-decoration: none;
+    color: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
