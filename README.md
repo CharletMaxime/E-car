@@ -80,3 +80,6 @@ Ce guide contient :
 - Les étapes d'installation de l'application sur un environnement local ou distant.
 - La maintenance et les mises à jour.
 - Un guide utilisateur pour chaque rôle (Apprenti, Moniteur, Administrateur).
+
+
+© Tous droits réservés pour l'IUT de Dijon et l'équipe Papers Please
