@@ -1,4 +1,4 @@
-### Projet E-CAR
+### Projet E-CAR réalisé au semestre 3
 
 #### Description du projet
 E-CAR est un logiciel de suivi d'avancement pour les apprentis à la conduite. Il permet de suivre en temps réel la progression des compétences des élèves conducteurs en enregistrant leurs performances lors des leçons pratiques. Le système offre :
